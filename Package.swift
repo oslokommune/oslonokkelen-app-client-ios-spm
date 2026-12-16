@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "OslonokkelenAppClient",
-            url: "https://github.com/oslokommune/oslonokkelen-app-client-ios-spm/releases/download/v1.0.18/OslonokkelenAppClient.xcframework.zip",
-            checksum: "bee817e50eede6d45e1e35a4fb5c6b9dfdec0cc49db3d2a4207be11435240a76"
+            url: "https://github.com/oslokommune/oslonokkelen-app-client-ios-spm/releases/download/v1.0.19/OslonokkelenAppClient.xcframework.zip",
+            checksum: "12be6963e37707e9fa98dee41fea1c331dc3048ba7c6a37d7b7ea52cf71586ff"
         )
     ]
 )
